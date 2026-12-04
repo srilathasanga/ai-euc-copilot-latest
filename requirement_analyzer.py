@@ -1,8 +1,8 @@
 import json
 from openai import OpenAI
+import streamlit as st
 
-client = OpenAI(api_key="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")
-#YOUR_OPENAI_API_KEY
+client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
 
 def analyze_requirement(requirement):
     prompt = f"""
